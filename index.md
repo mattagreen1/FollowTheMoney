@@ -1,6 +1,6 @@
 # Cash Trail Tycoon — Privacy Policy
 
-**Last updated:** October 2026
+**Last updated:** November 2026
 
 ## Summary
 
@@ -35,7 +35,7 @@ Everything in a bill's record except the photo is uploaded and is visible to oth
 
 When you use the social features:
 
-- **Follow relationships** — which users you follow and who follows you (visible to other users on profile pages)
+- **Friends** — who you're friends with. Only you and that friend can see it. Friends can see your profile even if it's private.
 - **Chase list serial numbers** — the bills you've added to your wishlist (used to notify you when one is logged; the serials themselves are stored alongside your account)
 - **Direct messages** — the text content of messages you send to other users, plus the timestamp and conversation participants. Messages are private between the two users in the conversation.
 - **Profile privacy preference** — whether your profile is set to public or private
@@ -64,7 +64,7 @@ User accounts and bill data are stored in **Google Firebase** (Firebase Authenti
 
 ## Who sees what
 
-- **Other users of the app** can see everything in a bill's record you log: denomination, serial, year, the place you tagged it with (its name, ZIP, and latitude/longitude), the date, and any note you added. They also see your username and display name (unless your profile is set to private — in which case bills you log are attributed to "Anonymous"), your followers/following counts, and direct messages you send to them.
+- **Other users of the app** can see everything in a bill's record you log: denomination, serial, year, the place you tagged it with (its name, ZIP, and latitude/longitude), the date, and any note you added. They also see your username and display name (unless your profile is set to private — in which case bills you log are attributed to "Anonymous"), and direct messages you send to them.
 - **You alone** see: your email, your real name, your bill photos, your chase list, your block list, and reports you submit.
 - **We (the developer)** can technically access all data stored in Firebase to operate the app, investigate moderation reports, and debug issues. We do not sell, share, or use any data for advertising.
 
